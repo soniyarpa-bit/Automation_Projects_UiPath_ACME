@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_rTP_TUw-k2v1WordRKJzQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/testdata/checks/260/Check-Request-For-48990303.pdf" CVScreenId="e1790cd3-7ec6-4bb8-8ee6-54a4e3dacd61" CvElementArea="1015, 581, 111, 34" CvTextArea="1053, 591, 33, 13" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="1016, 583, 110, 33" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Save' /&gt;" Guid="09ae9680-4eea-4884-b2cc-f9ca277b41c7" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Save As' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="54813b34311e9d13a21be1ff21f0150c.png" xmlns="">0tWsBGMmaEEeVIBfAI37Xpw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

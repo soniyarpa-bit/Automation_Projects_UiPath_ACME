@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_xvSTgzqk0W9v41mZt4LrA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/107337842" CVScreenId="6f4217d5-221a-4faf-a88e-b051b45d3007" CvElementArea="380, 556, 261, 45" CvTextArea="422, 567, 202, 22" CvTextArgument="Download Check Request" CvType="Button" DesignTimeRectangle="383, 557, 256, 42" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname=' Download*' tag='BUTTON' /&gt;" Guid="c5c5edf7-08ef-4e16-a9fa-ffe7b3c24b61" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="370862e38928223dd0a5acc1c8f343ff.png" xmlns="">0mEj38XrxuE6IGWvtIzsEkg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

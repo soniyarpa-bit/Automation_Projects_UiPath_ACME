@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Dashboard",
+  "Type": "App",
+  "Id": "3oeNTqAgH0ilwlvaKQwznA",
+  "Reference": "V-ZRjfTtXkmnga38KYgJVg/3oeNTqAgH0ilwlvaKQwznA",
+  "Created": "2025-09-02T14:38:39.4798282Z",
+  "Updated": "2025-09-02T14:38:39.4798282Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
